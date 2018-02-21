@@ -1,4 +1,4 @@
-```
+``` py
 def teiHeader (templateTei="/url/teiHeader_template.xml", fichierCSV="/url/theses/theses.csv"):
   with open (templateTei) as fichier:
     template=fichier.read()
