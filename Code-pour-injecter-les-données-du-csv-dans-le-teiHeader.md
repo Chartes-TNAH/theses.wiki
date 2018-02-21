@@ -1,3 +1,4 @@
+```
 def teiHeader (templateTei="/url/teiHeader_template.xml", fichierCSV="/url/theses/theses.csv"):
   with open (templateTei) as fichier:
     template=fichier.read()
@@ -10,3 +11,4 @@ def teiHeader (templateTei="/url/teiHeader_template.xml", fichierCSV="/url/these
         with open ('url/theses/data/pos'+ligne["promotion"]+'/pos'+ligne["id"]+"/"+ligne["nom"]+"_teiHeader"+'.xml', 'w') as teiComplet:  
           teiComplet.write(fichierAuteur)
 teiHeader() 
+```
