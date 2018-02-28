@@ -1,3 +1,5 @@
+Voici ma page .xsl pour transformer le body des positions. Cette variante est un peu salle mais ça marche assez bien. Il y a quelques petits changements qui ne sont pas comptabilisés ici (p.ex. le mot "conclusion" dans l'attribut)
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns="http://www.tei-c.org/ns/1.0" exclude-result-prefixes="tei"  version="2.0">
